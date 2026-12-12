@@ -1,8 +1,7 @@
 # Intelligent Spyder #   
 
 #### Author: Suyog Kumar Sethia ####                      
-Currently version 2 upgrades are parked.  
-You may refer LICENSE.md for info regarding usage.    
+Version 2 upgrades are parked.    
 
 ## What Spyder does? ##
 1. Picks job from queue, crawls webpages for stocks, parses crawled webpages, and generates 'tabular' report.   
