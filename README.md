@@ -1,17 +1,18 @@
 # Intelligent Spyder #   
 
 #### Author: Suyog Kumar Sethia ####                      
-Version 2 upgrades are parked.
+Version 2 upgrades are parked, due to other priorities.
+Last significant update: 2022
 
 ## What Spyder does? ##
 1. Picks job from queue, crawls webpages for stocks, parses crawled webpages, and generates 'tabular' report.   
 2. App scraps top 5 gainers, top 5 loosers, and trending stocks from Bombay Stock Exchange(BSE)    
 3. App processes database collection's keys statistics, and generates tabular report.        
-4. [In pipeline] db optimization
-5. [In pipeline] dashboarding and reporting
-6. [In pipeline] stock analytics
-7. [In pipeline] model and autoML
-8. * [In pipeline] Leverage Agentic AI and AI Agents
+4. [parked] db optimization
+5. [parked] dashboarding and reporting
+6. [parked] stock analytics
+7. [parked] model and autoML
+8. [parked] Leverage Agentic AI and AI Agents
 
 ## Workflow: ##
 1. app creates and auto-syncs jobs  (implemented both handmade job-queue and redis job-queue) 
